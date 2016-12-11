@@ -6,10 +6,10 @@ sitePass is another solution. It works best as a Chrome extension that lives in 
 
 You can use the web version anywhere (including your smartphone or tablet), install the extension (which pulls the url from your current tab) for your personal computers, or install the Android app for offline use.
 
-[Android App](https://play.google.com/store/apps/details?id=net.whentheresawill.sitepass)
-[Check the sitePass source code on GitHub](https://github.com/whenther/sitePass)
-[Chrome Extension](https://chrome.google.com/webstore/detail/sitepass/knipommgdbefafccijppfjoiokhcedgn)
-[Web Version](http://whenther.github.io/sitePass)
+- [Android App](https://play.google.com/store/apps/details?id=net.whentheresawill.sitepass)
+- [Check the sitePass source code on GitHub](https://github.com/whenther/sitePass)
+- [Chrome Extension](https://chrome.google.com/webstore/detail/sitepass/knipommgdbefafccijppfjoiokhcedgn)
+- [Web Version](http://whenther.github.io/sitePass)
 
 ## The Problem
 When choosing a good password, you want it to be two things: strong, and unique. Let's talk for a second about what that means, and then why sitePass can help.
